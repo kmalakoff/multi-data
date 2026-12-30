@@ -1,6 +1,6 @@
 import assert from 'assert';
 import MultiData from 'multi-data';
-import encodeUTF8 from '../lib/encodeUTF8.ts';
+import encodeUTF8 from '../lib/encode-utf8.ts';
 
 describe('form-data', () => {
   describe('constructor', () => {
